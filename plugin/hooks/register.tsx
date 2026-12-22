@@ -22,7 +22,7 @@ export function lastCodeBlock(text: string): string | undefined {
 }
 
 export const INSTALL_HINT =
-  'the hintvim app was not found. Run /hintvim:setup, or: brew install jeongjaesoon/tap/hintvim && hintvim setup'
+  'the hintvim app was not found. Run /hintvim:setup, or: brew install --cask jeongjaesoon/tap/hintvim && hintvim setup'
 
 // Hint mode lives in the Hintvim app: it needs the Accessibility tree and
 // a global key, and no mod surface reaches either. The URL scheme also starts
