@@ -98,8 +98,10 @@ Desktop's prompt box prints `/hintvim isn't a command here.` under either comman
 ## Update
 
 ```bash
-brew upgrade hintvim && hintvim setup
+brew upgrade --cask hintvim && hintvim setup
 ```
+
+If you installed the formula, use `--formula` instead of `--cask`.
 
 `hintvim setup` restarts the new app. Don't run `hintvim uninstall` to upgrade: it resets the Accessibility permission.
 
