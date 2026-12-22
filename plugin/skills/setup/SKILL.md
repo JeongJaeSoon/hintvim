@@ -11,7 +11,7 @@ and a global key that no plugin can reach.
 1. Check what is there: `command -v hintvim && hintvim doctor`. If every line
    reads `ok`, stop and say so.
 2. If `hintvim` is missing and `brew` exists, install it:
-   `brew install jeongjaesoon/tap/hintvim`
+   `brew install --cask jeongjaesoon/tap/hintvim`
 3. Without Homebrew, build from source (needs the Xcode Command Line Tools,
    `xcode-select --install`):
    ```bash

@@ -2,8 +2,13 @@
 
 ## Unreleased
 
+### Changed
+
+- `/hintvim`의 설치 안내와 `/hintvim:setup`이 README와 같이 Homebrew Cask로 설치합니다.
+
 ### Fixed
 
+- README의 업데이트 명령에 `--cask`를 넣었습니다. 이름만 쓰면 Homebrew가 Formula로 해석해 Cask 설치를 업데이트하지 못합니다.
 - `/hintvim:doctor`가 `setup --app-only`로 설치한 환경에서 login item을 고칠 때 플러그인과 mods 스위치를 켜지 않도록 `--app-only`를 유지합니다.
 
 ## [1.1.0] - 2026-10-06
