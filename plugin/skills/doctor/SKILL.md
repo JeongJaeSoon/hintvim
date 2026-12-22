@@ -13,7 +13,7 @@ For each `FAIL` line:
 |---|---|
 | `app: not running` | `hintvim start` |
 | `login item: not loaded`, `plugin: … not installed`, `mods switch: needed` | `hintvim setup` (idempotent); add `--app-only` if doctor says `plugin: skipped by setup --app-only` |
-| `accessibility: not allowed` | The user turns it on in System Settings > Privacy & Security > Accessibility. If hintvim is listed and already on, the app was rebuilt or upgraded and the old entry no longer matches: remove it with `-`, then `hintvim stop && hintvim start` to be asked again. |
+| `accessibility: not allowed` | The user turns it on in System Settings > Privacy & Security > Accessibility. If hintvim is listed and already on, the entry is for a build with a different signature (every source build gets a new one, and so does the first upgrade from one to a signed release): remove it with `-`, then `hintvim stop && hintvim start` to be asked again. |
 | `claude CLI: not found` | Claude Desktop installs its own copy the first time its Code tab opens. |
 
 Then run `hintvim doctor` again and report the result.
