@@ -5,8 +5,8 @@ description: Install the hintvim app that /hintvim and Ctrl+; need — "set up h
 
 # Install the hintvim app
 
-The plugin only forwards `/hintvim`; hint mode itself runs in a small macOS menu bar app,
-because it needs the Accessibility API and a global key that no plugin can reach.
+`/hintvim` only forwards to a small macOS menu bar app: hint mode needs the Accessibility API
+and a global key that no plugin can reach.
 
 1. Check what is there: `command -v hintvim && hintvim doctor`. If every line
    reads `ok`, stop and say so.
